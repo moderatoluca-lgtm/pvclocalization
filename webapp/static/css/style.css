@@ -1,0 +1,7 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h2, h5 {
+  font-weight: 600;
+}
